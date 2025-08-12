@@ -1,0 +1,145 @@
+body {
+    text-align: center;
+    font-family: "Atma", system-ui;
+    //background: linear-gradient(#a2d2ff, #EFB0C9);
+    color: white;
+    background: repeating-linear-gradient(
+    90deg,
+    #1C475A,
+    #1C475A 75px,
+    #224C62 75px,
+    #224C62 100px
+);
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 2px black;
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+#rocket-img {
+    width: 200px;
+    border-radius: 50%;
+    border: 10px dotted #83ACC3;
+    margin-bottom: 20px;
+}
+
+#bday-age {
+    background: #83ACC3;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin: 10px 0 20px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #83ACC3;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images/gift-cover.jpg");
+    background-size: cover;
+}
+
+#gift-img-happy:hover {
+    background-image: url("images/happy.gif");
+    background-position: 0px -80px;
+    background-repeat: no-repeat;
+}
+
+#gift-img-handsome {
+    height: 410px;
+}
+
+#gift-img-cool:hover {
+    background-image: url("images/cool.gif");
+}
+
+#gift-img-handsome:hover {
+    background-image: url("images/handsome.gif");
+}
+
+
+#gift-img-genius:hover {
+    background-image: url("images/genius.gif");
+    background-position: -50px 0px;
+    background-repeat: no-repeat;
+}
+
+#gift-img-sister:hover {
+    background-image: url("images/sister.gif");
+}
+
+#gift-img-silly:hover {
+    background-image: url("images/silly.gif");
+}
+
+#gift-img-little:hover {
+    background-image: url("images/little.gif");
+}
+
+#gift-img-birthday:hover {
+    background-image: url("images/birthday.gif");
+}
+#gift-img-pets:hover {
+    background-image: url("images/pets.gif");
+}
+
+#footer {
+    font-size: 20px;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
+/* 
+Add the footer paragraph according to the design. 
+Configure the anchor tag to open the link in a new tab.
+Forgotten how to do it? Google it! 
+
+Link: 
+https://scrimba.com/learn/htmlandcss
+
+Text:
+Want to create your own Birthday GIFt site? Take this HTML & CSS course.
+*/
